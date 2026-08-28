@@ -21,6 +21,7 @@ public class DummyFilter implements Filter {
 
         if(!uri.startsWith("/api/")) {
             filterChain.doFilter(servletRequest, servletResponse);
+            return;
         }
 
         System.out.println("Dummy filter called");
