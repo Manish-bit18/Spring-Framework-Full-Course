@@ -17,7 +17,7 @@ public class FilterConfig {
 
         //registrationBean.setOrder();
 
-        registrationBean.addUrlPatterns("/api/*, /admin/*");
+        registrationBean.addUrlPatterns("/api/*", "/admin/*");
 
         return registrationBean;
     }
